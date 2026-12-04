@@ -5,3 +5,5 @@ Inventory is stored locally in each browser, not synchronized. Use JSON backup a
 Version 1.3.2: server verification after writes, same-revision state reconciliation, foreground sync checks, sticky dialog actions, blank Excel swatch text. Live two-device testing required.
 
 Version 1.3.3: confirmed baseline, three-way row reconciliation, durable in-flight write IDs, legacy Undo filtering, versioned scripts, conflict recovery diagnostics. Existing Firebase document and rules retained. Simulated reconciliation tests passed; real Firebase, browser restart and iPhone tests still required. Do not run older versions concurrently. Back up before upgrade.
+
+Version 1.4: six local-only sort modes; alternate views show brand/material on each card. Firebase SDK initialization retries on reconnect and foreground checks, including after an offline launch. Existing authenticated session recovery depends on Firebase/browser persistence; explicit sign-in may still be needed if the session expired. Existing inventory and sync journal keys unchanged. Excel export unchanged. Back up before upgrading and test on both devices.
