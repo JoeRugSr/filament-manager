@@ -1,3 +1,5 @@
 FILAMENT MANAGER — installable web app
 Unzip and publish the entire folder on an HTTPS static web host (for example GitHub Pages or Netlify). Open the resulting HTTPS URL in Safari on iPhone, tap Share, then Add to Home Screen. On Windows use Edge or Chrome's install app option. For a desktop-only local test, run python -m http.server 8000 inside this folder and visit http://localhost:8000.
 Inventory is stored locally in each browser, not synchronized. Use JSON backup and restore to transfer it. CSV opens in Excel 2010; save as XLSX in Excel if desired. Photo OCR uses Tesseract.js loaded from a CDN and needs internet on first use; recognition is best effort, not a complete product catalog. Confirm all fields before adding. Manual entry and inventory changes work offline after initial app caching. No hosting or live device testing has been performed.
+
+Version 1.3.1: server verification after writes, same-revision state reconciliation, foreground sync checks, sticky dialog actions, blank Excel swatch text. Live two-device testing required.
